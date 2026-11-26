@@ -116,6 +116,6 @@ void main() {
     expect(row.review.pages, 3.5);
     expect(row.review.sessions, 6);
     expect(row.recitation.grades['excellent'], 1);
-    expect(row.recitation.errors.tajweed, 1);
+    expect(row.recitation.tajweedErrors, 1);
   });
 }
